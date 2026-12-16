@@ -1,4 +1,4 @@
-# Cas Space
+# 中科宇航
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,9 +68,9 @@ Cas Space is a company surfaced via the API Evangelist harvest backlog (source: 
 
 **Areas:** Company
 
-## Cas Space on APIs.io
+## 中科宇航 on APIs.io
 
-Everything profiled for Cas Space is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cas-space/](https://apis.io/providers/cas-space/)** — or go straight to one of the APIs or properties below.
+Everything profiled for 中科宇航 is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cas-space/](https://apis.io/providers/cas-space/)** — or go straight to one of the APIs or properties below.
 
 ### Published properties
 
@@ -80,7 +80,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Cas Space Domain Security](https://apis.io/security/cas-space/cas-space-domain-security/)
+- [中科宇航 Domain Security](https://apis.io/security/cas-space/cas-space-domain-security/)
 
 ## Where to find this API
 
@@ -90,7 +90,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-15
+**Kin Score 0.4** — minimal · rubric 0.38.0 · scored 2026-12-16
 
 | Facet | Score |
 |---|---|
@@ -131,6 +131,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
 
 **Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
@@ -140,7 +142,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Cas Space: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for 中科宇航: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
